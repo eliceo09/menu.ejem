@@ -1,0 +1,69 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("./img/images.jfif");
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#main {
+  background-color: #fff;
+  width: 80%;
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+
+#carta {
+  height: 85%;
+  width: 100%;
+  margin: 20px 2px 20px 2px;
+  background-color: burlywood;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+#tituloCarta {
+  font-size: 1em;
+  margin-bottom: 20px;
+  background-image: url("./img/pngtree-scratched-grid-texture-beige-background-image_769839.jpg");
+  background-size: cover;
+  padding: 20px;
+  border-bottom: 2px solid #000000;
+  border-top: 2px solid #000000;
+}
+
+#listaCarta {
+  list-style: none;
+  overflow: scroll;
+  padding: 20px;
+}
+
+li {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+@media (max-width: 375px) {
+  #main {
+    flex-direction: column;
+  }
+
+  #carta {
+    width: 250px;
+    margin: 10px 0;
+  }
+}
